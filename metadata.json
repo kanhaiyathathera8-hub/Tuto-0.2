@@ -1,0 +1,6 @@
+{
+  "name": "Tuto 0.2",
+  "description": "AI-powered bilingual English and Hindi learning platform with voice tutor, grammar checker, vocabulary builder, interactive quizzes, and progress dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Tuto 0.2</string>
+    <string name="brand_tag">#TUTO 0.2</string>
+    <string name="brand_tagline">Your Personal AI English Teacher</string>
+    <string name="welcome_subtitle">Speak fluently, master grammar, ace UP Board Class 10, and build vocabulary with your bilingual AI coach.</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="signing_in">Signing you in…</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_tutor">AI Tutor</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_profile">Profile</string>
+    <string name="mic_permission_needed">Microphone permission is needed for live English &amp; Hindi voice recognition.</string>
+    <string name="grant_permission">Allow Microphone</string>
+    <string name="new_chat">New Chat</string>
+    <string name="copy_message">Copy</string>
+    <string name="speak_aloud">Listen</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="daily_practice_title">Daily Practice Hub</string>
+    <string name="up_board_title">UP Board Class 10 Mode</string>
+    <string name="study_studio_title">Course &amp; Study Studio</string>
+</resources>
